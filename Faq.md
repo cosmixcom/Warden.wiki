@@ -8,7 +8,7 @@ You Can Use ServerGuard To Report Rule Breakers On Any Minecraft Server. (Bedroc
 ## Do You Need An Account?
 No, You Don't and You Never Will!
 
-##Do You Have To Pay!
+## Do You Have To Pay!
 No, You Don't, Unless You Want Premium!
 
 Ask Questions At:
