@@ -1,9 +1,9 @@
-# ServerGuard FAQ
+# Warden FAQ
 
 ***
 
-## What Can You Use ServerGuard For?
-You Can Use ServerGuard To Report Rule Breakers On Any Minecraft Server. (Bedrock or Java!)
+## What Can You Use Warden Reports For?
+You Can Use Warden To Report Rule Breakers On Any Minecraft Server. (Bedrock or Java!)
 
 ## Do You Need An Account?
 No, You Don't and You Never Will!
@@ -13,4 +13,4 @@ No, You Don't, Unless You Want Premium!
 
 ## Contact
 Ask Questions At:
-info.ServerGuard@gmail.com
+biz.Warden@gmail.com
