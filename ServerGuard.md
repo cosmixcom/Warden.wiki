@@ -1,1 +1,0 @@
-## ServerGuard Is The Best Way To Report Players
