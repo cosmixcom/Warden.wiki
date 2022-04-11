@@ -1,5 +1,5 @@
 # Reports
-If You Go To Our Reports Page, (serverguard.wixsite.com/serverguard/reports) There Are Three Fields To Fill Out.
+If You Go To Our Reports Page, (serverguard.wixsite.com/warden/reports) There Are Three Fields To Fill Out.
 ![Fields](https://imgur.com/a/VfB0aTE)
 ### First Field
 The First Field Is Reported Players, This Field Is Meant For The Player That You A Reporting (If There Are More Than One Insert Commas Inbetween).
