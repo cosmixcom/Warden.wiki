@@ -1,1 +1,1 @@
-Copyright Ⓒ 2022 ServerGuard. All Rights Reserved.
+Copyright Ⓒ 2022 Warden. All Rights Reserved.
